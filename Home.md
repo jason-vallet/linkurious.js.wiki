@@ -1,4 +1,4 @@
-**This wiki is a clone from the original [Linkurious.js GitHub wiki](https://github.com/Linkurious/linkurious.js) now defunct.**
+**/!\ This wiki is a clone from the original [Linkurious.js GitHub wiki](https://github.com/Linkurious/linkurious.js) now defunct. /!\**
 
 Linkurious.js is developed in pure Javascript. It uses Sigma.js for its graph data structure and visualization engine, which provides both **Canvas**, **WebGL** and **SVG** renderers for nodes and edges. Sigma.js is highly flexible thanks to its modular architecture, and is extensible by plugins. The linkurious.js toolkit contains **more than 30 plugins**, combined to work together and tested for integration into modern Web applications.
 
