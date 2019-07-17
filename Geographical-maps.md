@@ -1,0 +1,1 @@
+Display an interactive geographical map and overlays behind the graph with the [Leaflet integration plugin](https://github.com/Linkurious/linkurious.js/tree/develop/plugins/sigma.plugins.leaflet).
